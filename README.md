@@ -16,7 +16,7 @@
 
 <a href="https://github.com/mirazul-dev"><img src="https://img.shields.io/badge/GITHUB-0C0518?style=for-the-badge&logo=github&logoColor=FFFFFF"/></a>
 <a href="https://www.linkedin.com/in/mern-miraz/"><img src="https://img.shields.io/badge/LINKEDIN-BB09F9?style=for-the-badge&logo=linkedin&logoColor=FFFFFF"/></a>
-<a href="https://mern-miraz.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-05CAAD?style=for-the-badge&logo=vercel&logoColor=0C0518"/></a>
+<a href="https://mirazul-portfolio-five.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-05CAAD?style=for-the-badge&logo=vercel&logoColor=0C0518"/></a>
 
 <br/><br/>
 
@@ -316,40 +316,6 @@ A dedicated repository for strengthening logical thinking, algorithmic knowledge
 <br/>
 
 **THINK · BUILD · LEARN · EVOLVE**
-
-</div>
-
-</td>
-</tr>
-</table>
-
----
-
-<table>
-<tr>
-<td bgcolor="#0C0518">
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<img width="100" src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" alt="Connect animation"/>
-
-I'm interested in software development, meaningful collaborations, and opportunities to grow as an engineer.
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/mern-miraz/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-BB09F9?style=for-the-badge&logo=linkedin&logoColor=FFFFFF"/></a>
-
-<a href="https://github.com/mirazul-dev"><img src="https://img.shields.io/badge/FOLLOW_ON_GITHUB-0C0518?style=for-the-badge&logo=github&logoColor=FFFFFF"/></a>
-
-<a href="https://mern-miraz.netlify.app/"><img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-05CAAD?style=for-the-badge&logo=vercel&logoColor=0C0518"/></a>
-
-<br/><br/>
-
-### Thanks for visiting my profile! 💜
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2500&pause=900&color=E855DE&center=true&vCenter=true&width=450&lines=Keep+Learning.;Keep+Building.;Keep+Growing." alt="Footer animation"/>
 
 </div>
 
