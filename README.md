@@ -1,81 +1,96 @@
 
-<!-- ==================== HEADER ==================== -->
+<!-- ===================================================== -->
+<!--                  MIRAZUL ISLAM                         -->
+<!--             PREMIUM GITHUB PROFILE                     -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7C3AED,100:06B6D4&height=220&section=header&text=Mirazul%20Islam&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Aspiring%20Software%20Engineer&descSize=17&descAlignY=58" />
-
-<img src="https://i.ibb.co.com/qMh5ND4d/mirazul-islam-react-frontend-developer-3.webp" width="180" alt="Mirazul Islam" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1220,35:1D4ED8,70:0D9488,100:8B5CF6&text=Mirazul%20Islam&fontSize=58&fontColor=F8FAFC&fontAlignY=36&desc=FULL-STACK%20DEVELOPER%20%7C%20ASPIRING%20SOFTWARE%20ENGINEER&descSize=15&descColor=BAE6FD&descAlignY=58&animation=fadeIn&stroke=3B82F6" />
 
 <br/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;Aspiring+Software+Engineer;JavaScript+%26+TypeScript+Developer;Backend+Architecture+Enthusiast;Passionate+Problem+Solver;Always+Learning+%26+Building" alt="Typing SVG" />
+<img src="https://i.ibb.co.com/qMh5ND4d/mirazul-islam-react-frontend-developer-3.webp" width="185" alt="Mirazul Islam"/>
+
+<br/><br/>
+
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Full-Stack+Web+Developer;JavaScript+%26+TypeScript+Developer;React+%26+NestJS+Enthusiast;Backend+Architecture+Explorer;Problem+Solver+%26+Lifelong+Learner" alt="Animated typing introduction"/>
 </a>
+
+<br/>
 
 <p>
-Building modern web applications and growing as a software engineer.
+  <strong>Building thoughtful digital experiences through clean code and modern engineering.</strong>
 </p>
 
+<br/>
+
 <a href="https://github.com/mirazul-dev">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=F8FAFC"/>
 </a>
 <a href="https://www.linkedin.com/in/mern-miraz/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://mern-miraz.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=mirazul-dev&label=PROFILE+VIEWS&color=7c3aed&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/mirazul-dev?label=Followers&style=for-the-badge&color=0891B2&logo=github" />
+<img src="https://komarev.com/ghpvc/?username=mirazul-dev&label=PROFILE%20VIEWS&color=3B82F6&style=for-the-badge" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/mirazul-dev?label=FOLLOWERS&style=for-the-badge&color=0D9488&logo=github" alt="GitHub followers"/>
 
 </div>
 
-<!-- ==================== ABOUT ME ==================== -->
+---
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
+<!-- ==================== ABOUT ==================== -->
 
-<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation" />
+## 👨‍💻 About Me
 
-I'm **Mirazul Islam**, a passionate Full-Stack Developer and aspiring Software Engineer from Bangladesh.
+<img align="right" width="270" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation"/>
 
-I enjoy building modern web applications, developing structured backend systems, and transforming complex problems into practical software solutions.
+I'm **Mirazul Islam**, a Full-Stack Developer from Bangladesh with a strong passion for software engineering and modern web technologies.
 
-My development philosophy revolves around **clean code, maintainability, security, performance, and continuous learning.**
+I enjoy turning ideas into functional applications, solving technical challenges, and exploring the engineering principles behind reliable software systems.
 
-- 🚀 Building modern full-stack applications.
+My focus is on building applications that are not only functional but also maintainable, secure, efficient, and thoughtfully designed.
+
+- 🚀 Developing modern full-stack web applications.
 - ⚙️ Exploring scalable backend architecture.
-- 🧠 Improving algorithmic and problem-solving skills.
-- 🌱 Learning advanced software engineering concepts.
-- 🤝 Open to collaboration and professional opportunities.
-- 🎯 Working towards becoming a well-rounded Software Engineer.
+- 💻 Working with JavaScript and TypeScript.
+- 🗄️ Exploring relational and NoSQL databases.
+- 🧠 Strengthening problem-solving and algorithmic skills.
+- 🌱 Continuously learning software engineering principles.
+- 🤝 Interested in meaningful collaborations and opportunities.
 
 <br clear="both"/>
 
+---
+
 <!-- ==================== DEVELOPER PROFILE ==================== -->
 
-## 💻 Developer Profile
+## 💡 Developer Profile
 
 ```typescript
 const mirazul = {
   name: "Mirazul Islam",
   location: "Bangladesh",
   role: "Full-Stack Developer",
-  ambition: "Software Engineer",
+  goal: "Software Engineer",
 
   languages: [
     "JavaScript",
-    "TypeScript"
+    "TypeScript",
+    "HTML",
+    "CSS"
   ],
 
   frontend: [
     "React.js",
     "Tailwind CSS",
-    "HTML5",
-    "CSS3"
+    "Vite"
   ],
 
   backend: [
@@ -89,72 +104,115 @@ const mirazul = {
     "PostgreSQL"
   ],
 
-  interests: [
-    "Backend Architecture",
-    "System Design",
-    "Problem Solving",
-    "Software Engineering"
+  tools: [
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Firebase"
   ],
 
-  mindset: "Learn. Build. Improve. Repeat."
+  interests: [
+    "Backend Engineering",
+    "System Design",
+    "Problem Solving",
+    "Clean Architecture"
+  ],
+
+  philosophy: "Learn. Build. Improve. Repeat."
 };
 ```
 
+---
+
 <!-- ==================== TECH STACK ==================== -->
 
-## 🛠️ Technical Arsenal
+## 🛠️ Technology Stack
 
 <div align="center">
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=js,ts,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=js,ts,html,css&theme=dark" alt="Programming languages"/>
 
 ### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=react,tailwind,vite&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite&theme=dark" alt="Frontend technologies"/>
 
 ### Backend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs&theme=dark" alt="Backend technologies"/>
 
 ### Database & ORM
 
-<img src="https://skillicons.dev/icons?i=mongodb,postgres&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mongodb,postgres&theme=dark" alt="Database technologies"/>
 
-<br/><br/>
+<br/>
 
-![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=for-the-badge&logo=typeorm&logoColor=white)
+<img src="https://img.shields.io/badge/TypeORM-262626?style=for-the-badge&logo=typeorm&logoColor=FE0803" alt="TypeORM"/>
 
-### Authentication & Security
+### Authentication & Services
 
-<img src="https://skillicons.dev/icons?i=firebase&theme=dark" />
+<img src="https://skillicons.dev/icons?i=firebase&theme=dark" alt="Firebase"/>
 
-<br/><br/>
+<img src="https://img.shields.io/badge/JWT-0B1220?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
 
-![JWT](https://img.shields.io/badge/JSON_Web_Token-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+### Development Tools
 
-### Development Tools & Deployment
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,vercel,netlify&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,vercel,netlify&theme=dark" alt="Development tools"/>
 
 </div>
+
+---
 
 <!-- ==================== ENGINEERING ==================== -->
 
-## ⚡ What I Focus On
+## ⚡ Engineering Focus
 
-<div align="center">
+<table>
+<tr>
+<td width="33%" align="center">
 
-| 🎨 Frontend | ⚙️ Backend | 🧠 Engineering |
-|:---:|:---:|:---:|
-| Responsive UI | RESTful APIs | Clean Code |
-| Component Architecture | Authentication | Problem Solving |
-| Modern Web Design | Database Integration | Design Patterns |
-| User Experience | Modular Architecture | System Design |
-| Performance | Data Management | Maintainability |
+### 🎨 Frontend
 
-</div>
+Responsive Interfaces
+
+Component Architecture
+
+User Experience
+
+Modern Web Design
+
+</td>
+<td width="33%" align="center">
+
+### ⚙️ Backend
+
+RESTful APIs
+
+Authentication
+
+Database Integration
+
+Modular Architecture
+
+</td>
+<td width="33%" align="center">
+
+### 🧠 Engineering
+
+Clean Code
+
+Problem Solving
+
+Design Principles
+
+System Design
+
+</td>
+</tr>
+</table>
+
+---
 
 <!-- ==================== PROJECTS ==================== -->
 
@@ -164,33 +222,45 @@ const mirazul = {
 <tr>
 <td width="50%" valign="top">
 
-### 📦 Zap Shift
+<h3>📦 Zap Shift</h3>
 
 **Parcel Delivery Management System**
 
-A full-stack web application designed to simplify parcel delivery management through modern interfaces and backend services.
+A full-stack application designed to simplify parcel delivery management through a modern web interface and backend services.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
 
-[![Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/mirazul-dev/zap-shift)
-[![Demo](https://img.shields.io/badge/Live_Demo-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://zap-shift-53715.web.app/)
+<br/><br/>
+
+<a href="https://github.com/mirazul-dev/zap-shift">
+<img src="https://img.shields.io/badge/VIEW_SOURCE-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://zap-shift-53715.web.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
 </td>
+
 <td width="50%" valign="top">
 
-### 🔐 Authentication System
+<h3>🔐 Authentication System</h3>
 
-**NestJS & PostgreSQL Authentication**
+**NestJS & PostgreSQL**
 
-A backend authentication project exploring structured architecture, relational databases, and authentication workflows.
+A backend project exploring structured application development, relational database integration, and authentication workflows.
 
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 
-[![Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/mirazul-dev/auth-by-postgress-nestjs)
+<br/><br/>
+
+<a href="https://github.com/mirazul-dev/auth-by-postgress-nestjs">
+<img src="https://img.shields.io/badge/VIEW_SOURCE-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
@@ -198,29 +268,38 @@ A backend authentication project exploring structured architecture, relational d
 <tr>
 <td width="50%" valign="top">
 
-### ⚙️ Backend NestJS
+<h3>⚙️ Backend NestJS</h3>
 
 **Modern Backend Development**
 
 Exploring modular architecture, dependency injection, REST API development, and maintainable backend structures.
 
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript"/>
 
-[![Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/mirazul-dev/Backend-NestJS)
+<br/><br/>
+
+<a href="https://github.com/mirazul-dev/Backend-NestJS">
+<img src="https://img.shields.io/badge/VIEW_SOURCE-2563EB?style=for-the-badge&logo=github"/>
+</a>
 
 </td>
+
 <td width="50%" valign="top">
 
-### 🧠 Problem Solving
+<h3>🧠 Problem Solving</h3>
 
 **Algorithms & Programming Fundamentals**
 
-A dedicated repository for developing logical thinking, algorithmic knowledge, and programming problem-solving skills.
+A dedicated repository for strengthening logical thinking, algorithmic knowledge, and programming problem-solving skills.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 
-[![Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/mirazul-dev/600-problem-solving)
+<br/><br/>
+
+<a href="https://github.com/mirazul-dev/600-problem-solving">
+<img src="https://img.shields.io/badge/VIEW_SOURCE-2563EB?style=for-the-badge&logo=github"/>
+</a>
 
 </td>
 </tr>
@@ -228,9 +307,13 @@ A dedicated repository for developing logical thinking, algorithmic knowledge, a
 
 <div align="center">
 
-[![All Repositories](https://img.shields.io/badge/Explore_All_Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mirazul-dev?tab=repositories)
+<a href="https://github.com/mirazul-dev?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0D9488?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
+
+---
 
 <!-- ==================== LEARNING ==================== -->
 
@@ -238,14 +321,16 @@ A dedicated repository for developing logical thinking, algorithmic knowledge, a
 
 <div align="center">
 
-![Advanced TypeScript](https://img.shields.io/badge/Advanced_TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![NestJS](https://img.shields.io/badge/Backend_Architecture-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/Database_Design-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![System Design](https://img.shields.io/badge/System_Design-7C3AED?style=for-the-badge)
-![Algorithms](https://img.shields.io/badge/Data_Structures_%26_Algorithms-F59E0B?style=for-the-badge)
-![Design Patterns](https://img.shields.io/badge/Software_Design_Patterns-059669?style=for-the-badge)
+<img src="https://img.shields.io/badge/Advanced_TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/NestJS_Architecture-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/System_Design-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data_Structures-0D9488?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Design_Patterns-2563EB?style=for-the-badge"/>
 
 </div>
+
+---
 
 <!-- ==================== GITHUB STATS ==================== -->
 
@@ -253,39 +338,52 @@ A dedicated repository for developing logical thinking, algorithmic knowledge, a
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mirazul-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mirazul-dev&show_icons=true&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1&icon_color=14B8A6&rank_icon=github" alt="GitHub statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mirazul-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mirazul-dev&layout=compact&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1&langs_count=8" alt="Top programming languages"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=mirazul-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img width="75%" src="https://streak-stats.demolab.com?user=mirazul-dev&hide_border=true&background=0B1220&ring=8B5CF6&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B" alt="GitHub contribution streak"/>
 
 </div>
 
-<!-- ==================== CONTRIBUTION GRAPH ==================== -->
+---
+
+<!-- ==================== ACTIVITY GRAPH ==================== -->
 
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=mirazul-dev&bg_color=0D1117&color=22D3EE&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" alt="GitHub Activity Graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mirazul-dev&bg_color=0B1220&color=CBD5E1&line=38BDF8&point=14B8A6&area=true&area_color=1D4ED8&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph" alt="GitHub activity graph"/>
 
 </div>
+
+---
 
 <!-- ==================== ENGINEERING MINDSET ==================== -->
 
-## 🎯 Engineering Mindset
-
-> Great software is not just about making things work.
-> It is about making them reliable, understandable,
-> maintainable, and ready for future growth.
+## 🎯 Engineering Philosophy
 
 <div align="center">
 
-**Think logically · Code cleanly · Build responsibly**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Write+Code+That+Matters.;Solve+Problems+With+Logic.;Build+With+Purpose.;Improve+Every+Single+Day." alt="Engineering philosophy animation"/>
+
+<br/><br/>
+
+> Great software is not just about making things work.
+>
+> It is about making them reliable, understandable,
+> maintainable, and ready for future growth.
+
+<br/>
+
+**THINK CLEARLY · BUILD SMARTLY · GROW CONTINUOUSLY**
 
 </div>
+
+---
 
 <!-- ==================== CONTACT ==================== -->
 
@@ -293,53 +391,65 @@ A dedicated repository for developing logical thinking, algorithmic knowledge, a
 
 <div align="center">
 
-<img width="100" src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" alt="Let's connect animation" />
+<img width="100" src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" alt="Let's connect"/>
 
-I'm open to meaningful collaborations, software development
-opportunities, and conversations about technology.
+I'm interested in software development, meaningful collaborations,
+and opportunities to grow as an engineer.
+
+<br/><br/>
 
 <a href="https://www.linkedin.com/in/mern-miraz/">
-<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/mirazul-dev">
-<img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Follow-0B1220?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://mern-miraz.netlify.app/">
-<img src="https://img.shields.io/badge/Visit_My_Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/Portfolio-Explore-0D9488?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### Thanks for visiting my profile! 💜
+### Thanks for visiting my profile! 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Keep+Learning.;Keep+Building.;Keep+Growing." alt="Footer typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=450&lines=Keep+Learning.;Keep+Building.;Keep+Growing." alt="Animated closing message"/>
 
 </div>
 
+---
 
-<h2 align="center">🐍 Contribution Snake</h2>
+<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+
+## 🐍 Contribution Snake
 
 <div align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/mirazul-dev/mirazul-dev/output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/mirazul-dev/mirazul-dev/output/github-contribution-grid-snake.svg"
-    />
-    <img
-      alt="GitHub Contribution Snake Animation"
-      src="https://raw.githubusercontent.com/mirazul-dev/mirazul-dev/output/github-contribution-grid-snake.svg"
-      width="100%"
-    />
-  </picture>
-</div>
 
+<p>Every contribution is a step forward.</p>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/mirazul-dev/mirazul-dev/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/mirazul-dev/mirazul-dev/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    alt="GitHub Contribution Snake Animation"
+    src="https://raw.githubusercontent.com/mirazul-dev/mirazul-dev/output/github-contribution-grid-snake.svg"
+    width="100%"
+  />
+</picture>
+
+</div>
 
 <!-- ==================== FOOTER ==================== -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:7C3AED,100:0F172A&height=130&section=footer" />
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:8B5CF6,35:0D9488,70:1D4ED8,100:0B1220"/>
+
+</div>
